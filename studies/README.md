@@ -8,8 +8,8 @@ This folder holds dated, self-contained studies. Each one gets its own subfolder
 
 | Study | What it covers | Status |
 |---|---|---|
-| [Better Bends](better-bends/) | Corrective bones in Blender — how an existing rig (Royal Skies, adapted to Auto-Rig Pro) combines helper bones, weights, constraints and pose-driven shape keys | Paper and supporting materials in preparation |
-| [Hand Rig Master Control](hand-rig-master-control/) | A hand skeleton placed by eye from reference footage, converted into an Auto-Rig Pro rig and driven by a one-control master | Paper in layout for Zenodo |
+| [Better Bends](better-bends/) | Corrective bones in Blender — how an existing rig (Royal Skies, adapted to Auto-Rig Pro) combines helper bones, weights, constraints and pose-driven shape keys | Published on Zenodo, DOI [10.5281/zenodo.24426948](https://doi.org/10.5281/zenodo.24426948) |
+| [Hand Rig Master Control](hand-rig-master-control/) | A hand skeleton placed by eye from reference footage, converted into an Auto-Rig Pro rig and driven by a one-control master | Published on Zenodo, DOI [10.5281/zenodo.24545559](https://doi.org/10.5281/zenodo.24545559) |
 
 ## Graphic design studies
 

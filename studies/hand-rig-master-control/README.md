@@ -27,7 +27,7 @@ Same environment as the Better Bends study. Behaviour in other versions has not 
 
 1. Download the file for the release tied to this study.
 2. Open it in Blender and use Save As to work on a copy.
-3. The full method, measurements and pose comparisons are documented in the accompanying paper, *Hand Rig Study: Auto-Rig Pro and a Master Control*.
+3. The full method, measurements and pose comparisons are documented in the paper, *Hand Rig Study: Auto-Rig Pro and a Master Control*, published on Zenodo (DOI [10.5281/zenodo.24545559](https://doi.org/10.5281/zenodo.24545559)).
 4. Keep pose, viewpoint and scale consistent when comparing results against the paper.
 
 ## Source material
@@ -40,4 +40,4 @@ Coneyl Taylor's original analysis and rig work are licensed under [Creative Comm
 
 ## Releases, Zenodo and citation
 
-This study is paired with a paper being prepared for Zenodo publication. Its release details, DOI and citation format will be added here once the record is live.
+Published as *Hand Rig Study: Auto-Rig Pro and a Master Control*, Zenodo, DOI [10.5281/zenodo.24545559](https://doi.org/10.5281/zenodo.24545559). Use the specific release associated with the paper when checking or citing results.
