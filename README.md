@@ -1,4 +1,4 @@
-# Design Vault
+# Blender
 
 Public home for Coneyl Taylor's research studies and supporting files, published alongside their Zenodo records.
 
