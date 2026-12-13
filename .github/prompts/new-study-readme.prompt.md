@@ -7,5 +7,5 @@ Follow the study README structure in `.github/copilot-instructions.md`, and matc
 
 The study is about: ${input:topic:what the study tests}
 
-List the Blender and AutoRig Pro versions used. If a version is unknown, leave it as a clearly marked placeholder.
+List the Blender and Auto-Rig Pro versions used. If a version is unknown, leave it as a clearly marked placeholder.
 Leave the DOI and any results as clearly marked placeholders. Don't invent numbers or findings.
