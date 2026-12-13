@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them using the metadata below."
+title: Blender_Vault
+authors:
+  - family-names: Taylor
+    given-names: Coneyl
+license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24426948
+    description: "Better Bends: Corrective Bones in Blender"
+  - type: doi
+    value: 10.5281/zenodo.24545559
+    description: "Hand Rig Study: Auto-Rig Pro and a Master Control"
