@@ -17,6 +17,10 @@ This repository holds finished materials that need a stable, citable, publicly a
 | Better Bends: Corrective Bones in Blender | DOI [10.5281/zenodo.24426948](https://doi.org/10.5281/zenodo.24426948) | [studies/better-bends/](studies/better-bends/) |
 | Hand Rig Study: Auto-Rig Pro and a Master Control | DOI [10.5281/zenodo.24545559](https://doi.org/10.5281/zenodo.24545559) | [studies/hand-rig-master-control/](studies/hand-rig-master-control/) |
 
+## How to cite
+
+Cite each study by its Zenodo DOI in the table above. To cite the repository as a whole, use the **Cite this repository** button in the sidebar, which reads [CITATION.cff](CITATION.cff).
+
 ## Licensing
 
 Coneyl Taylor's original text and analysis are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Third-party assets referenced within individual studies retain their own licences; check each study's own README before redistributing anything from it.
